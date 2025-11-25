@@ -1,0 +1,5 @@
+INDEX VERSION 1.134+C:\Users\Tarde\VERA\DESARROLLO DE INTERFACES 2ª EVALUACIÓN\.metadata\.plugins\org.eclipse.jdt.core
+3453313424.index
+97248423.index
+1865797976.index
+1829756797.index
